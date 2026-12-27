@@ -1,0 +1,36 @@
+{
+  "updated": "2026-12-27",
+  "exercises": {
+    "w_wall_walk": {
+      "n": "Wall walk",
+      "cat": "power",
+      "m": ["shoulders", "core", "arms"],
+      "eq": "wall",
+      "cue": "Chest to the floor, feet walk up the wall, hands walk in. Slow and tight, no banana back.",
+      "how": "Lie face down with your feet against a wall. Press up, walk the feet up the wall and walk the hands in as close as you can with the ribs tucked and hips stacked. Walk back out under control until the chest is on the floor. Stop at a 45 degree angle if your shoulders or wrists complain.",
+      "faults": ["Lower back sagging", "Rushing the way down", "Hands too close before you are strong enough"],
+      "tempo": "controlled",
+      "alt": ["ohp", "bearCrawl", "pushup"]
+    }
+  },
+  "metcons": [
+    {
+      "id": "walk_mm_skip",
+      "n": "Wall walk, man maker, skipping",
+      "fmt": "every", "secs": 180, "rounds": 6,
+      "moves": [["w_wall_walk", "2", ""], ["manmaker", "3", "2×7–10kg"], ["skipRope", "30 s fast", ""]],
+      "src": "Muscle Fit Program",
+      "url": "https://www.musclefitprogram.com/workouts/wall-to-whip",
+      "added": "2026-12-27"
+    },
+    {
+      "id": "bbj_jerk",
+      "n": "Burpee box jump + clean & jerk",
+      "fmt": "every", "secs": 180, "rounds": 5,
+      "moves": [["burpeeBox", "7", "low box"], ["dbHangCJ", "6", "2×8–12kg"]],
+      "src": "CrossFit Restoration",
+      "url": "https://crossfitrestoration.com/wod-june-26-2026/",
+      "added": "2026-12-27"
+    }
+  ]
+}
